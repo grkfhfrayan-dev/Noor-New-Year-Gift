@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090817">
+<title>إلى نور | هدية السنة الجديدة</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&display=swap');
+:root{--bg:#090817;--lav:#c8b6ff;--pink:#f2b9dc;--muted:#b8b2cc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#28204c 0%,#111027 35%,var(--bg) 75%);color:#f7f2ff;font-family:'Cairo',sans-serif;min-height:100vh;overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0}
+main{position:relative;z-index:1}
+section{min-height:100svh;padding:72px 22px;display:flex;align-items:center;justify-content:center;text-align:center}
+.wrap{width:min(720px,100%);margin:auto}
+.eyebrow{letter-spacing:3px;color:var(--lav);font-size:.78rem}
+h1,h2{font-family:'Amiri',serif;font-weight:700;line-height:1.35}
+h1{font-size:clamp(3.6rem,14vw,7rem);margin:8px 0;color:#fff;text-shadow:0 0 35px #b79aff70}
+h2{font-size:clamp(2rem,7vw,3.3rem);margin:0 0 20px}
+p{line-height:2.2;color:#ddd7ee;font-size:1.05rem}
+.glow{color:var(--pink);text-shadow:0 0 22px #e9a9df80}
+button{font:600 1rem 'Cairo';border:1px solid #cbb8ff80;color:#fff;background:linear-gradient(135deg,#8a68c9,#59427f);padding:14px 28px;border-radius:999px;cursor:pointer;box-shadow:0 8px 35px #8b6aca40;transition:.25s}
+button:hover{transform:translateY(-3px);box-shadow:0 12px 40px #bca0ff65}
+.hero-card,.letter,.promise{border:1px solid #c7b3ff35;background:#ffffff09;backdrop-filter:blur(12px);border-radius:28px;padding:clamp(25px,6vw,48px);box-shadow:0 20px 80px #0005}
+.small{font-size:.9rem;color:var(--muted)}
+.divider{width:70px;height:1px;background:linear-gradient(90deg,transparent,var(--lav),transparent);margin:25px auto}
+.heart{font-size:1.5rem;color:var(--pink);filter:drop-shadow(0 0 12px #ef9edc)}
+.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:28px}
+.reason{border:1px solid #c7b3ff2c;background:#ffffff08;border-radius:18px;padding:18px;color:#eee8fb}
+.reason span{display:block;color:var(--pink);font-size:1.3rem;margin-bottom:7px}
+.final{background:radial-gradient(ellipse at center,#34234e70,transparent 65%)}
+footer{padding:25px;text-align:center;color:#938aa9;font-size:.8rem}
+.hidden{display:none}
+@media(max-width:480px){.reasons{grid-template-columns:1fr}section{padding:55px 18px}}
+.music-toggle{position:fixed;z-index:5;bottom:16px;left:16px;padding:10px 16px;font-size:.82rem;background:#211a38eF;border-color:#cbb8ff55;backdrop-filter:blur(10px)}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+<main>
+<section id="home">
+ <div class="wrap hero-card">
+  <div class="eyebrow">✦ هدية صغيرة مع بداية عام جديد ✦</div>
+  <h1>نور</h1>
+  <p>في زحمة الأيام… في أشخاص يصير وجودهم أجمل تفصيل.</p>
+  <div class="divider"></div>
+  <button id="open">افتحي هديتكِ ✦</button>
+  <p class="small">رسالة بسيطة… لكنها مكتوبة بكل اهتمام.</p>
+ </div>
+</section>
+<section id="letter">
+ <div class="wrap letter">
+  <div class="eyebrow">رسالة من ريان إلى نور</div>
+  <h2>إلى نور عيوني…</h2>
+  <p>بحبك يا أغلى وأحلى شي صارلي بحياتي، بحبك يا نور عيوني.</p>
+  <p>بدونك يومي ماله طعم. اليوم كملنا عام جديد مع بعض، الله يديمك لي طول العمر ويحفظك من كل شر. 💙</p>
+  <p>ذي هدية بسيطة مني لك عشان العام الجديد، أتمنى تعجبك.</p>
+  <p class="glow">وأرجع أقول: أحبك يا نبض قلبي. 💙</p>
+  <div class="divider"></div>
+  <p class="small">مع حبي: ريان 💙</p>
+  <div class="heart">♡</div>
+ </div>
+</section>
+<section id="wishes">
+ <div class="wrap">
+  <div class="eyebrow">أمنيات للسنوات القادمة</div>
+  <h2>أشياء أتمنى نعيشها <span class="glow">سوا</span></h2>
+  <p>يمكن ما عندي صور تجمع كل لحظاتنا، لكن عندي أمنيات كثيرة للحظات الجاية معكِ.</p>
+  <div class="reasons">
+   <div class="reason"><span>☾</span>ليلة نحكي فيها بدون ما نحس بالوقت</div>
+   <div class="reason"><span>✧</span>أيام جديدة نصنع فيها ذكريات حلوة</div>
+   <div class="reason"><span>♡</span>أحلام نحققها مع بعض</div>
+   <div class="reason"><span>✦</span>سنة جديدة نملؤها باللحظات الجميلة</div>
+  </div>
+  <p class="small" style="margin-top:28px">والأجمل؟ إن أجمل الذكريات لسه قدامنا. 💙</p>
+ </div>
+</section>
+<section class="final">
+ <div class="wrap promise">
+  <div class="eyebrow">عام جديد… وأمنية واحدة</div>
+  <h2>كل عام وأنتِ بخير يا نور</h2>
+  <p>أتمنى أن تكون هذه السنة بداية لأشياء جميلة تستحقينها، وأن تجدي فيها من الفرح أكثر مما تتمنين.</p>
+  <p class="glow">سنة جديدة سعيدة، يا أجمل صدفة. ♡</p>
+  <div class="divider"></div>
+  <p class="small">من شخص يتمنى لكِ كل الخير.</p>
+  <button id="surprise">اضغطي هنا يا نور ✦</button>
+  <p id="surpriseText" class="glow hidden" aria-live="polite">نور، يمكن ما عندي صور تجمع كل لحظاتنا، لكن عندي أمنيات كثيرة للحظات الجاية معكِ. 💙</p>
+  <button id="top">إلى البداية ↑</button>
+ </div>
+</section>
+</main>
+<footer>صُنعت هذه الصفحة خصيصًا لنور ✦</footer>
+<button id="musicToggle" class="music-toggle" type="button" aria-pressed="false">♫ تشغيل أجواء هادئة</button>
+<script>
+const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');
+let w,h,stars=[];
+function resize(){w=canvas.width=innerWidth*devicePixelRatio;h=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';stars=Array.from({length:Math.min(150,Math.floor(innerWidth/5))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.5+.3,a:Math.random(),s:Math.random()*.012+.003}))}
+function draw(){ctx.clearRect(0,0,w,h);for(const s of stars){s.a+=s.s;if(s.a>1||s.a<.15)s.s*=-1;ctx.globalAlpha=s.a;ctx.fillStyle='#e9ddff';ctx.beginPath();ctx.arc(s.x,s.y,s.r*devicePixelRatio,0,Math.PI*2);ctx.fill()}requestAnimationFrame(draw)}
+addEventListener('resize',resize);resize();draw();
+document.getElementById('open').addEventListener('click',()=>document.getElementById('letter').scrollIntoView({behavior:'smooth'}));
+document.getElementById('top').addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+let audioContext=null, musicNodes=[], musicTimer=null, musicOn=false, noteIndex=0;
+const musicButton=document.getElementById('musicToggle');
+const notes=[261.63,329.63,392.00,329.63,293.66,349.23,440.00,349.23];
+function playSoftNote(){
+ if(!audioContext || audioContext.state!=='running') return;
+ const now=audioContext.currentTime, freq=notes[noteIndex%notes.length]; noteIndex++;
+ const osc=audioContext.createOscillator(), gain=audioContext.createGain();
+ osc.type='sine'; osc.frequency.setValueAtTime(freq,now);
+ gain.gain.setValueAtTime(0.0001,now);
+ gain.gain.exponentialRampToValueAtTime(0.025,now+0.7);
+ gain.gain.exponentialRampToValueAtTime(0.0001,now+3.2);
+ osc.connect(gain); gain.connect(audioContext.destination);
+ osc.start(now); osc.stop(now+3.25);
+ musicNodes.push(osc);
+}
+musicButton.addEventListener('click',async()=>{
+ if(!musicOn){
+  const AudioCtx=window.AudioContext||window.webkitAudioContext;
+  if(!AudioCtx){musicButton.textContent='الصوت غير مدعوم في هذا المتصفح';return;}
+  audioContext=audioContext||new AudioCtx();
+  await audioContext.resume();
+  musicOn=true; musicButton.setAttribute('aria-pressed','true');
+  musicButton.textContent='♫ إيقاف الأجواء';
+  playSoftNote(); musicTimer=setInterval(playSoftNote,2100);
+ }else{
+  musicOn=false; musicButton.setAttribute('aria-pressed','false');
+  musicButton.textContent='♫ تشغيل أجواء هادئة';
+  clearInterval(musicTimer); musicTimer=null;
+  if(audioContext) await audioContext.suspend();
+ }
+});
+document.getElementById('surprise').addEventListener('click',()=>{
+ const message=document.getElementById('surpriseText');
+ message.classList.remove('hidden');
+ document.getElementById('surprise').textContent='💙';
+});
+</script>
+</body>
+</html>
